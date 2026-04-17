@@ -1,0 +1,9 @@
+{
+  "name": "SmartCheck",
+  "description": "A smart attendance system using face recognition, QR codes, and GPS verification.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
